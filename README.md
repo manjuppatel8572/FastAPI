@@ -1,0 +1,1 @@
+<hr> This is a FASTAPI basd project <hr\>
